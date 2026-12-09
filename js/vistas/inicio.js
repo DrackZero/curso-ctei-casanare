@@ -6,9 +6,26 @@ import * as progreso from '../nucleo/progreso.js';
 import * as evaluacion from '../nucleo/evaluacion.js';
 import * as almacen from '../datos/almacen.js';
 import { PAGINAS, recurso } from '../config.js';
-import { esc } from '../ui/componentes.js';
+import { esc, abrirLupa, tipoDocumento } from '../ui/componentes.js';
 
 let busqueda = '';
+
+/* Materiales transversales del curso (curso.json → materialesGenerales): la infografía
+   general y los documentos que sirven para todos los módulos. */
+function materialesGenerales(c, mats) {
+  const g = c.materialesGenerales;
+  if (!g) return '';
+  const info = mats.find(x => x.id === g.infografia && x.archivo);
+  const docs = (g.documentos || []).map(id => mats.find(x => x.id === id)).filter(x => x && x.archivo);
+  if (!info && !docs.length) return '';
+  return `<section class="panel mat-curso">
+    <div class="panel-cab"><h3>Materiales generales del curso</h3></div>
+    <div class="mat-curso-in">
+      ${info ? `<img src="${recurso(info.archivo)}" alt="${esc(info.titulo)}" data-lupa="${recurso(info.archivo)}" title="Haga clic para ampliar">` : ''}
+      ${docs.length ? `<ul>${docs.map(d => `<li><a href="${esc(recurso(d.archivo))}" target="_blank" rel="noopener">${esc(d.titulo)}</a> <span class="pista">(${tipoDocumento(d.archivo)})</span></li>`).join('')}</ul>` : ''}
+    </div>
+  </section>`;
+}
 
 const u = await montarMarco({ activo: 'inicio' });
 if (u) pintar();
@@ -48,7 +65,7 @@ async function pintar() {
     <div><span class="k">Modalidad</span><span class="v">Virtual asincrónica</span></div>
     <div><span class="k">Duración total</span><span class="v">${esc(c.duracion)}</span></div>
     <div><span class="k">Enfoque</span><span class="v">Microaprendizaje</span></div>
-    <div><span class="k">Producto final</span><span class="v">Ficha Básica de Proyecto</span></div>
+    <div><span class="k">Producto final</span><span class="v">Ficha final integradora</span></div>
     <div style="display:flex;align-items:center"><a class="btn" href="${PAGINAS.modulo}?m=${siguiente.id}">Continuar en el módulo ${siguiente.numero}</a></div>
   </section>
 
@@ -62,6 +79,8 @@ async function pintar() {
     <span class="rotulo" style="margin-right:.3rem">Ruta</span>
     ${c.rutaFormativa.map((r, i) => `${i ? '<span class="fl">→</span>' : ''}<span class="paso">${esc(r)}</span>`).join('')}
   </section>
+
+  ${materialesGenerales(c, mats)}
 
   <section class="cifras">
     <div class="cifra"><span class="v">${progreso.avanceGeneral(u.id, mods, secs)}%</span><span class="k">Avance del curso</span></div>
@@ -103,6 +122,7 @@ async function pintar() {
     }).join('')}
   </section>` : '<p class="pista">No se encontraron módulos con ese término. Pruebe con otra palabra.</p>'}`;
 
+  document.querySelectorAll('[data-lupa]').forEach(im => im.addEventListener('click', () => abrirLupa(im.dataset.lupa, im.alt)));
   const f = document.getElementById('form-buscar');
   f.addEventListener('submit', ev => { ev.preventDefault(); busqueda = document.getElementById('q').value; pintar(); });
   const lq = document.getElementById('limpiar-q');

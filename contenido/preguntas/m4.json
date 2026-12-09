@@ -1,161 +1,89 @@
 {
   "moduloId": "m4",
   "numero": 4,
-  "titulo": "Sistema CTeI y formulación de proyectos de Ciencia, Tecnología e Innovación",
+  "titulo": "Formulación de proyectos bajo metodología MGA",
   "notaMinima": 70,
-  "preguntasPorIntento": 8,
-  "nota": "Banco v2 redactado por el equipo de desarrollo a partir de los resultados de aprendizaje. Requiere validación del responsable técnico del módulo.",
+  "preguntasPorIntento": 6,
+  "nota": "Cuestionario de la Biblioteca CTeI reconstruida (noviembre de 2026). Las respuestas correctas y la retroalimentación están en los solucionarios internos del equipo docente, que no vinieron en el paquete: deben cargarse desde el editor de contenidos.",
+  "actualizado": "2026-12-09",
   "preguntas": [
     {
-      "id": "m4-p01",
-      "enunciado": "El modelo de quíntuple hélice articula a:",
-      "opciones": [
-        "El Estado, la academia, la empresa, la sociedad civil y el ambiente",
-        "Las universidades y las empresas, con apoyo de los centros de investigación",
-        "El Estado y los organismos de cooperación internacional que financian proyectos",
-        "La Gobernación, las alcaldías y los concejos municipales del departamento"
-      ],
-      "resultadoAprendizaje": 1,
-      "resultadoTexto": "Reconoce actores y roles del Sistema CTeI bajo enfoque de quíntuple hélice.",
+      "id": "m4-e01",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "enunciado": "¿La MGA Web reemplaza el diagnóstico?",
+      "opciones": [
+        "Solo si la entidad es territorial",
+        "Sí, valida todo",
+        "No; registra datos sustentados previamente",
+        "Sí cuando no hay datos"
+      ],
+      "observacion": "",
+      "validadoPor": ""
     },
     {
-      "id": "m4-p02",
-      "enunciado": "En la quíntuple hélice, el rol principal de la academia es:",
-      "opciones": [
-        "Expedir las normas y políticas que rigen el sistema de ciencia y tecnología",
-        "Financiar con recursos propios todos los proyectos de innovación del territorio",
-        "Generar y transferir conocimiento mediante la investigación y la formación",
-        "Comercializar los productos y servicios que resultan de los proyectos"
-      ],
-      "resultadoAprendizaje": 1,
-      "resultadoTexto": "Reconoce actores y roles del Sistema CTeI bajo enfoque de quíntuple hélice.",
+      "id": "m4-e02",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "enunciado": "¿Cuál es el orden de los cuatro módulos de la MGA?",
+      "opciones": [
+        "Programación–Evaluación–Preparación–Identificación",
+        "Preparación–Programación–Identificación–Evaluación",
+        "Evaluación–Preparación–Identificación–Programación",
+        "Identificación–Preparación–Evaluación–Programación"
+      ],
+      "observacion": "",
+      "validadoPor": ""
     },
     {
-      "id": "m4-p03",
-      "enunciado": "Para un proyecto de innovación agroindustrial en Casanare, un aliado del sector productivo sería:",
-      "opciones": [
-        "El concejo municipal, que aprueba el presupuesto del municipio",
-        "Una emisora comunitaria que difunde los avances del proyecto",
-        "Una institución educativa de básica primaria de la zona rural",
-        "Una asociación de productores o una empresa del sector"
-      ],
-      "resultadoAprendizaje": 2,
-      "resultadoTexto": "Identifica aliados técnicos, académicos, productivos, públicos, sociales y territoriales.",
+      "id": "m4-e03",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "enunciado": "¿Qué diferencia un producto de un resultado?",
+      "opciones": [
+        "El producto es bien o servicio; el resultado es cambio esperado",
+        "El producto es la meta financiera",
+        "El resultado es el contrato",
+        "No hay diferencia"
+      ],
+      "observacion": "",
+      "validadoPor": ""
     },
     {
-      "id": "m4-p04",
-      "enunciado": "¿Qué diferencia la investigación del desarrollo tecnológico?",
-      "opciones": [
-        "Son la misma actividad, pero la investigación la hacen las universidades y el desarrollo, las empresas",
-        "La investigación genera conocimiento; el desarrollo tecnológico lo usa para crear o mejorar productos",
-        "La investigación solo se realiza en laboratorios, mientras que el desarrollo tecnológico se hace en campo",
-        "El desarrollo tecnológico no requiere conocimiento previo; la investigación siempre parte de una patente"
-      ],
-      "resultadoAprendizaje": 3,
-      "resultadoTexto": "Diferencia investigación, desarrollo tecnológico, innovación, apropiación social, transferencia y fortalecimiento de capacidades.",
+      "id": "m4-e04",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "enunciado": "¿Qué se compara en la evaluación ex ante?",
+      "opciones": [
+        "Nombres de los proponentes",
+        "Alternativas y sus costos, beneficios y supuestos",
+        "Logotipos y formatos",
+        "Cantidad de anexos únicamente"
+      ],
+      "observacion": "",
+      "validadoPor": ""
     },
     {
-      "id": "m4-p05",
-      "enunciado": "La apropiación social del conocimiento se refiere a:",
-      "opciones": [
-        "El registro de patentes y derechos de autor a nombre de la entidad para proteger el conocimiento",
-        "La publicación de los resultados en revistas científicas internacionales indexadas",
-        "Procesos para que las comunidades comprendan, usen y transformen el conocimiento en su contexto",
-        "La compra de tecnología desarrollada en otros países para usarla en el territorio"
-      ],
-      "resultadoAprendizaje": 3,
-      "resultadoTexto": "Diferencia investigación, desarrollo tecnológico, innovación, apropiación social, transferencia y fortalecimiento de capacidades.",
+      "id": "m4-e05",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "enunciado": "¿Cuál es un indicador de resultado?",
+      "opciones": [
+        "Cantidad de salas alquiladas",
+        "Cantidad de material impreso",
+        "Porcentaje de participantes que aplican información en decisiones",
+        "Número de contratos firmados"
+      ],
+      "observacion": "",
+      "validadoPor": ""
     },
     {
-      "id": "m4-p06",
-      "enunciado": "¿Qué hace que un proyecto sea de Ciencia, Tecnología e Innovación?",
-      "opciones": [
-        "Que tenga un componente de conocimiento: genera, adapta, transfiere o aplica conocimiento",
-        "Que utilice computadores, software u otros equipos tecnológicos en sus actividades",
-        "Que lo ejecute una universidad o un grupo de investigación reconocido por el Ministerio de Ciencia",
-        "Que su presupuesto supere el monto mínimo que exige la convocatoria de CTeI"
-      ],
-      "resultadoAprendizaje": 4,
-      "resultadoTexto": "Identifica el componente de conocimiento de una iniciativa.",
+      "id": "m4-e06",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
-    },
-    {
-      "id": "m4-p07",
-      "enunciado": "En un proyecto CTeI, la novedad se refiere a:",
+      "enunciado": "¿Qué hacer si no hay cotizaciones ni análisis suficientes?",
       "opciones": [
-        "Que el proyecto se presente por primera vez a una convocatoria de la entidad",
-        "Que utilice la tecnología más reciente y costosa disponible en el mercado",
-        "Que el nombre y el logo del proyecto sean originales y fáciles de recordar",
-        "Lo que el proyecto aporta que no existía antes en ese contexto"
+        "Omitir alternativas",
+        "Afirmar viabilidad definitiva",
+        "Inventar valores",
+        "Explicitar perfil preliminar y pendientes"
       ],
-      "resultadoAprendizaje": 5,
-      "resultadoTexto": "Analiza novedad, resultados y evidencias CTeI.",
-      "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
-    },
-    {
-      "id": "m4-p08",
-      "enunciado": "¿Cuál de las siguientes es una evidencia de un resultado CTeI?",
-      "opciones": [
-        "El compromiso del equipo de obtener resultados en una etapa posterior del proyecto",
-        "Un prototipo validado, una publicación o un informe técnico verificable",
-        "El número de reuniones de seguimiento que realizó el equipo durante la ejecución",
-        "Una nota de prensa publicada el día del lanzamiento oficial del proyecto"
-      ],
-      "resultadoAprendizaje": 5,
-      "resultadoTexto": "Analiza novedad, resultados y evidencias CTeI.",
-      "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
-    },
-    {
-      "id": "m4-p09",
-      "enunciado": "Los niveles de madurez tecnológica (TRL) indican:",
-      "opciones": [
-        "La experiencia acumulada por el equipo investigador en años de trabajo",
-        "Qué tan cerca está una tecnología de usarse en condiciones reales",
-        "El costo total de la tecnología, incluidos el desarrollo y el mantenimiento",
-        "El número de usuarios que tiene una aplicación o plataforma tecnológica"
-      ],
-      "resultadoAprendizaje": 6,
-      "resultadoTexto": "Reconoce niveles de madurez tecnológica cuando aplique.",
-      "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
-    },
-    {
-      "id": "m4-p10",
-      "enunciado": "El mapa de actores sirve para:",
-      "opciones": [
-        "Ubicar en un mapa del departamento las sedes de la entidad y de cada uno de sus aliados",
-        "Elaborar el organigrama de la Gobernación y de sus secretarías",
-        "Listar los contratistas que ejecutarán las actividades del proyecto",
-        "Identificar quiénes pueden aportar al proyecto, su rol, su interés y su influencia"
-      ],
-      "resultadoAprendizaje": 7,
-      "resultadoTexto": "Construye una matriz de clasificación y un mapa de actores.",
-      "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "observacion": "",
+      "validadoPor": ""
     }
-  ],
-  "actualizado": "2026-10-20"
+  ]
 }

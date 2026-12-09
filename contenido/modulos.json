@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-10-27",
-  "fuente": "Documento «MÓDULOS DE FORMACIÓN» — Gobernación de Casanare",
+  "actualizado": "2026-12-09",
+  "fuente": "Biblioteca CTeI reconstruida (noviembre de 2026), entregada por el equipo de CTeI",
   "modulos": [
     {
       "id": "m1",
@@ -10,359 +10,455 @@
       "colorSuave": "#E6F1EA",
       "duracion": "8 horas",
       "nivel": "Introductorio",
-      "producto": "Ficha de Oportunidad de Innovación",
+      "producto": "Ficha de oportunidad de innovación pública",
       "publicado": true,
       "infografias": [
         {
-          "material": "ficha-m1",
-          "titulo": "Ficha del módulo 1"
-        },
-        {
-          "material": "tematica-m1a",
-          "titulo": "¿Qué es la innovación pública?"
-        },
-        {
-          "material": "tematica-m1b",
-          "titulo": "Innovación pública y generación de valor público"
+          "material": "infografia-m1",
+          "titulo": "Infografía del módulo 1"
         }
       ],
       "proposito": "Fortalecer la capacidad del participante para reconocer y utilizar el conocimiento disponible en entidades, comunidades y territorios, comprender la innovación pública como una herramienta de mejora y formular una oportunidad inicial orientada a generar valor público.",
       "competencia": "Reconoce la gestión del conocimiento y la innovación pública como herramientas para identificar oportunidades de mejora, fortalecer la toma de decisiones y generar valor público en el territorio.",
       "resultados": [
-        "Explica qué es la gestión del conocimiento y su importancia para la gestión pública territorial.",
-        "Diferencia conocimiento tácito y explícito.",
-        "Reconoce la innovación pública como proceso de mejora, adaptación o creación de soluciones.",
-        "Relaciona conocimiento, innovación y valor público.",
-        "Identifica una oportunidad de innovación aplicable a una situación real."
+        "Diferencia datos, información y conocimiento, y reconoce conocimiento tácito y explícito.",
+        "Identifica oportunidades de mejora pública que no dependan exclusivamente de tecnología.",
+        "Justifica el valor público y redacta una ficha inicial de oportunidad."
       ],
       "contenidos": [
         "Gestión del conocimiento",
-        "Conocimiento tácito y explícito",
+        "Tipos de conocimiento",
         "Innovación pública",
         "Valor público",
-        "Oportunidades de innovación territorial",
-        "Construcción de la Ficha de Oportunidad de Innovación"
+        "Oportunidades de innovación territorial"
       ],
       "recursos": [
-        "Audiovisuales del Módulo 1",
-        "Guía complementaria del Módulo 1",
-        "Mapa inicial de conocimiento",
-        "Ficha de Oportunidad de Innovación",
-        "Caso aplicado al contexto de Casanare"
+        "Ficha conceptual y ruta de aprendizaje",
+        "Cartilla de estudio desarrollada (lectura principal)",
+        "Infografía del módulo",
+        "Lecturas y fuentes oficiales",
+        "Taller territorial y rúbrica",
+        "Plantilla editable del producto",
+        "Evaluación en la plataforma",
+        "Síntesis y cierre",
+        "Glosario temático"
       ],
-      "actividad": "Seleccionar una situación susceptible de mejora e identificar conocimiento disponible, actores, capacidades, brechas y valor público esperado.",
-      "formativa": "Autoevaluación conceptual + lista de chequeo de la Ficha de Oportunidad.",
-      "conexion": "La oportunidad identificada se convierte en el insumo para delimitar y formular técnicamente el problema en el Módulo 2.",
+      "actividad": "Desarrollar el taller territorial del módulo y construir el producto: Ficha de oportunidad de innovación pública.",
+      "formativa": "Cuestionario del módulo en la plataforma, actividad de transferencia, autoevaluación y rúbrica del taller.",
+      "conexion": "A continuación, inicia el módulo 2: Sistema CTeI, actores y fuentes de financiación.",
       "documentos": [
         {
-          "material": "guia-m1",
-          "titulo": "Guía de estudio del Módulo 1 (PDF, borrador)"
+          "material": "ficha-m1",
+          "titulo": "Ficha conceptual y ruta de aprendizaje"
+        },
+        {
+          "material": "cartilla-m1",
+          "titulo": "Cartilla de estudio desarrollada"
+        },
+        {
+          "material": "lecturas-m1",
+          "titulo": "Lecturas y fuentes oficiales"
+        },
+        {
+          "material": "taller-m1",
+          "titulo": "Taller territorial y rúbrica"
+        },
+        {
+          "material": "plantilla-m1",
+          "titulo": "Plantilla editable del producto"
+        },
+        {
+          "material": "sintesis-m1",
+          "titulo": "Síntesis y cierre"
+        },
+        {
+          "material": "glosario-m1",
+          "titulo": "Glosario temático"
         }
       ]
     },
     {
       "id": "m2",
       "numero": 2,
-      "titulo": "Problemas públicos, retos territoriales y diagnóstico basado en evidencia",
+      "titulo": "Sistema CTeI, actores y fuentes de financiación",
       "color": "#E65401",
       "colorSuave": "#FCEDE2",
       "duracion": "8 horas",
       "nivel": "Básico-aplicado",
-      "producto": "Árbol de problemas, árbol de objetivos y reto territorial",
+      "producto": "Mapa de actores, roles, compromisos y fuentes posibles",
       "publicado": true,
       "infografias": [
         {
-          "material": "ficha-m2",
-          "titulo": "Ficha del módulo 2"
-        },
-        {
-          "material": "tematica-m2",
-          "titulo": "Del problema a la solución: el ciclo de formulación y el árbol de objetivos"
+          "material": "infografia-m2",
+          "titulo": "Infografía del módulo 2"
         }
       ],
-      "proposito": "Transformar una necesidad u oportunidad general en un problema público o territorial claramente delimitado, sustentado con evidencia y analizado mediante causas, efectos, población, actores y objetivos.",
-      "competencia": "Analiza problemas territoriales con evidencia y aplica herramientas básicas de diagnóstico para formular retos susceptibles de convertirse en proyectos.",
+      "proposito": "Este módulo tiene como propósito que el participante reconozca el Sistema Nacional y Departamental de Ciencia, Tecnología e Innovación, así como los actores, roles, fuentes de financiación e instancias de articulación que pueden intervenir en la formulación y gestión de proyectos CTeI.",
+      "competencia": "Reconoce los actores, roles, instancias y fuentes de financiación del Sistema CTeI, relacionándolos con oportunidades de formulación, articulación y gestión de proyectos territoriales bajo el enfoque de quíntuple hélice.",
       "resultados": [
-        "Diferencia necesidad, problema y solución.",
-        "Formula un problema central como situación negativa existente.",
-        "Identifica evidencia pertinente para sustentar el problema.",
-        "Analiza causas y efectos mediante árbol de problemas.",
-        "Delimita población y territorio afectados.",
-        "Construye árbol de objetivos y formula un reto territorial.",
-        "Explora alternativas preliminares sin anticipar una única solución."
+        "Distingue el SNCTI y sus instancias territoriales de las organizaciones que desarrollan proyectos.",
+        "Asigna roles verificables a actores y define alianzas viables.",
+        "Identifica posibles mecanismos de financiación sin confundirlos con asignaciones aprobadas."
       ],
       "contenidos": [
-        "De la oportunidad al problema central",
-        "Evidencia: cómo demostrar que el problema existe",
-        "Causas y efectos",
-        "Población y actores",
-        "Árbol del problema",
-        "Árbol de objetivos",
-        "Formulación del reto territorial",
-        "Alternativas preliminares de solución"
+        "Sistema Nacional y Departamental de CTeI",
+        "Actores y quíntuple hélice",
+        "Roles de formulación y ejecución",
+        "Fuentes de financiación",
+        "Convocatorias y alianzas"
       ],
       "recursos": [
-        "Audiovisuales del Módulo 2",
-        "Guía complementaria del Módulo 2",
-        "Ficha de fuentes y evidencias",
-        "Plantilla de árbol de problemas y objetivos",
-        "Ficha de Identificación del Proyecto"
+        "Ficha conceptual y ruta de aprendizaje",
+        "Cartilla de estudio desarrollada (lectura principal)",
+        "Infografía del módulo",
+        "Lecturas y fuentes oficiales",
+        "Taller territorial y rúbrica",
+        "Plantilla editable del producto",
+        "Evaluación en la plataforma",
+        "Síntesis y cierre",
+        "Glosario temático"
       ],
-      "actividad": "Construir el árbol de problemas de una situación real, identificar evidencia y transformar el diagnóstico en un reto territorial.",
-      "formativa": "Autoevaluación + revisión de coherencia entre problema, causas, efectos y objetivos.",
-      "conexion": "El diagnóstico consolidado se convierte en la base para estructurar el proyecto bajo lógica MGA en el Módulo 3.",
+      "actividad": "Convertir los conceptos del módulo en un producto práctico y argumentado: Mapa de actores, roles, compromisos y fuentes posibles. El trabajo contribuye al perfil final de la iniciativa.",
+      "formativa": "Cuestionario del módulo en la plataforma, actividad de transferencia («En un párrafo, describe qué decisión de tu producto parcial no está respaldada todavía y qué evidencia necesitarías para mejorarla»), autoevaluación y rúbrica del taller.",
+      "conexion": "A continuación, inicia el módulo 3: Problemas públicos, retos territoriales y diagnóstico basado en evidencia.",
       "documentos": [
         {
-          "material": "guia-m2",
-          "titulo": "Guía de estudio del Módulo 2 (PDF, borrador)"
+          "material": "ficha-m2",
+          "titulo": "Ficha conceptual y ruta de aprendizaje"
+        },
+        {
+          "material": "cartilla-m2",
+          "titulo": "Cartilla de estudio desarrollada"
+        },
+        {
+          "material": "lecturas-m2",
+          "titulo": "Lecturas y fuentes oficiales"
+        },
+        {
+          "material": "taller-m2",
+          "titulo": "Taller territorial y rúbrica"
+        },
+        {
+          "material": "plantilla-m2",
+          "titulo": "Plantilla editable del producto"
+        },
+        {
+          "material": "sintesis-m2",
+          "titulo": "Síntesis y cierre"
+        },
+        {
+          "material": "glosario-m2",
+          "titulo": "Glosario temático"
         }
-      ]
+      ],
+      "criterioProducto": "Producto esperado: Mapa de actores, roles, compromisos y fuentes posibles. Se considera suficientemente desarrollado cuando cada decisión pueda explicarse, tenga relación con el problema, registre evidencia o declare hipótesis pendientes y pueda ser utilizada en el módulo siguiente."
     },
     {
       "id": "m3",
       "numero": 3,
-      "titulo": "Formulación de proyectos bajo Metodología General Ajustada – MGA",
+      "titulo": "Problemas públicos, retos territoriales y diagnóstico basado en evidencia",
       "color": "#0066C8",
       "colorSuave": "#E3EFFB",
-      "duracion": "10 horas",
+      "duracion": "8 horas",
       "nivel": "Básico-aplicado",
-      "producto": "Perfil básico de proyecto",
+      "producto": "Árbol de problemas, objetivos y ficha de evidencia",
       "publicado": true,
       "infografias": [
         {
-          "material": "ficha-m3",
-          "titulo": "Ficha del módulo 3"
-        },
-        {
-          "material": "tematica-m3",
-          "titulo": "Del problema al proyecto: la ruta MGA"
+          "material": "infografia-m3",
+          "titulo": "Infografía del módulo 3"
         }
       ],
-      "proposito": "Convertir el diagnóstico territorial en una estructura preliminar de proyecto de inversión pública, articulando objetivos, alternativa, cadena de valor, productos, actividades, indicadores, presupuesto, cronograma, riesgos y sostenibilidad.",
-      "competencia": "Estructura los componentes básicos de un proyecto de inversión pública bajo la lógica de la Metodología General Ajustada – MGA.",
+      "proposito": "Este módulo tiene como propósito fortalecer la capacidad del participante para identificar problemas públicos o territoriales de manera clara, delimitada y sustentada en evidencia.",
+      "competencia": "Analiza problemas públicos o territoriales mediante herramientas de diagnóstico, evidencia, árbol de problemas y formulación de retos, con el fin de estructurar iniciativas orientadas a soluciones pertinentes y viables.",
       "resultados": [
-        "Relaciona problema, objetivo y alternativa de solución.",
-        "Construye una cadena de valor coherente.",
-        "Diferencia productos de actividades.",
-        "Formula indicadores y metas básicas.",
-        "Organiza un presupuesto y cronograma preliminar.",
-        "Identifica riesgos y acciones de sostenibilidad.",
-        "Verifica la coherencia interna del perfil del proyecto."
+        "Formula un problema sin anticipar una solución tecnológica.",
+        "Sustenta magnitud y causas con evidencia documentada y reconoce vacíos de información.",
+        "Organiza causas, efectos y objetivos en una estructura coherente."
       ],
       "contenidos": [
-        "Proyecto de inversión pública y MGA",
-        "Objetivos y alternativas",
-        "Cadena de valor",
-        "Productos y actividades",
-        "Indicadores y metas",
-        "Presupuesto y costos",
-        "Cronograma",
-        "Riesgos",
-        "Sostenibilidad",
-        "Perfil básico de proyecto"
+        "De necesidad a problema formulable",
+        "Delimitación del problema",
+        "Diagnóstico con evidencia",
+        "Árbol de problemas",
+        "Árbol de objetivos y reto territorial"
       ],
       "recursos": [
-        "Audiovisuales del Módulo 3",
-        "Guía complementaria del Módulo 3",
-        "Plantilla de perfil básico MGA",
-        "Ejemplo aplicado a Casanare",
-        "Cuaderno de herramientas y plantillas"
+        "Ficha conceptual y ruta de aprendizaje",
+        "Cartilla de estudio desarrollada (lectura principal)",
+        "Infografía del módulo",
+        "Lecturas y fuentes oficiales",
+        "Taller territorial y rúbrica",
+        "Plantilla editable del producto",
+        "Evaluación en la plataforma",
+        "Síntesis y cierre",
+        "Glosario temático"
       ],
-      "actividad": "Diligenciar progresivamente un perfil básico de proyecto usando el problema trabajado en el módulo anterior.",
-      "formativa": "Autoevaluación + lista de coherencia interna del perfil MGA.",
-      "conexion": "El perfil formulado será analizado en el Módulo 4 para determinar su componente CTeI, actores y capacidades requeridas.",
+      "actividad": "Convertir los conceptos del módulo en un producto práctico y argumentado: Árbol de problemas, objetivos y ficha de evidencia. El trabajo contribuye al perfil final de la iniciativa.",
+      "formativa": "Cuestionario del módulo en la plataforma, actividad de transferencia («En un párrafo, describe qué decisión de tu producto parcial no está respaldada todavía y qué evidencia necesitarías para mejorarla»), autoevaluación y rúbrica del taller.",
+      "conexion": "A continuación, inicia el módulo 4: Formulación de proyectos bajo metodología MGA.",
       "documentos": [
         {
-          "material": "guia-m3",
-          "titulo": "Guía de estudio del Módulo 3 (PDF, borrador)"
+          "material": "ficha-m3",
+          "titulo": "Ficha conceptual y ruta de aprendizaje"
+        },
+        {
+          "material": "cartilla-m3",
+          "titulo": "Cartilla de estudio desarrollada"
+        },
+        {
+          "material": "lecturas-m3",
+          "titulo": "Lecturas y fuentes oficiales"
+        },
+        {
+          "material": "taller-m3",
+          "titulo": "Taller territorial y rúbrica"
+        },
+        {
+          "material": "plantilla-m3",
+          "titulo": "Plantilla editable del producto"
+        },
+        {
+          "material": "sintesis-m3",
+          "titulo": "Síntesis y cierre"
+        },
+        {
+          "material": "glosario-m3",
+          "titulo": "Glosario temático"
         }
-      ]
+      ],
+      "criterioProducto": "Producto esperado: Árbol de problemas, objetivos y ficha de evidencia. Se considera suficientemente desarrollado cuando cada decisión pueda explicarse, tenga relación con el problema, registre evidencia o declare hipótesis pendientes y pueda ser utilizada en el módulo siguiente."
     },
     {
       "id": "m4",
       "numero": 4,
-      "titulo": "Sistema CTeI y formulación de proyectos de Ciencia, Tecnología e Innovación",
+      "titulo": "Formulación de proyectos bajo metodología MGA",
       "color": "#003B7F",
       "colorSuave": "#E3EAF4",
-      "duracion": "8 horas",
+      "duracion": "10 horas",
       "nivel": "Básico-aplicado",
-      "producto": "Matriz de clasificación CTeI + mapa de actores y aliados",
+      "producto": "Perfil preliminar bajo enfoque MGA con evidencias y supuestos",
       "publicado": true,
       "infografias": [
         {
-          "material": "ficha-m4",
-          "titulo": "Ficha del módulo 4"
-        },
-        {
-          "material": "tematica-m4a",
-          "titulo": "El Sistema Nacional de CTeI y sus actores"
-        },
-        {
-          "material": "tematica-m4b",
-          "titulo": "Cuando una idea se convierte en innovación"
+          "material": "infografia-m4",
+          "titulo": "Infografía del módulo 4"
         }
       ],
-      "proposito": "Reconocer el ecosistema CTeI y analizar cuándo una iniciativa puede considerarse de Ciencia, Tecnología e Innovación, identificando componente de conocimiento, tipología, novedad, resultados, evidencias, actores y aliados.",
-      "competencia": "Diferencia tipologías y resultados CTeI, reconoce actores del sistema y clasifica preliminarmente una iniciativa según su componente de conocimiento.",
+      "proposito": "Este módulo tiene como propósito fortalecer las capacidades del participante para estructurar los componentes básicos de un proyecto de inversión pública bajo el enfoque de la Metodología General Ajustada MGA.",
+      "competencia": "Estructura los elementos básicos de un proyecto de inversión pública, aplicando criterios de identificación, preparación, cadena de valor, programación, indicadores, riesgos y sostenibilidad.",
       "resultados": [
-        "Reconoce actores y roles del Sistema CTeI bajo enfoque de quíntuple hélice.",
-        "Identifica aliados técnicos, académicos, productivos, públicos, sociales y territoriales.",
-        "Diferencia investigación, desarrollo tecnológico, innovación, apropiación social, transferencia y fortalecimiento de capacidades.",
-        "Identifica el componente de conocimiento de una iniciativa.",
-        "Analiza novedad, resultados y evidencias CTeI.",
-        "Reconoce niveles de madurez tecnológica cuando aplique.",
-        "Construye una matriz de clasificación y un mapa de actores."
+        "Distingue la metodología MGA del aplicativo MGA Web y sus cuatro módulos de registro.",
+        "Estructura de forma coherente identificación, preparación, evaluación y programación.",
+        "Elabora un perfil preliminar con población, alternativas, productos, indicadores, costos y riesgos."
       ],
       "contenidos": [
-        "Sistema CTeI y quíntuple hélice",
-        "Actores, roles y capacidades",
-        "¿Qué hace que un proyecto sea CTeI?",
-        "Investigación",
-        "Desarrollo tecnológico",
-        "Innovación",
-        "Apropiación social del conocimiento",
-        "Transferencia y fortalecimiento de capacidades",
-        "Novedad, resultados y evidencias",
-        "Madurez tecnológica cuando aplique",
-        "Mapa de actores y clasificación CTeI"
+        "Introducción a la MGA",
+        "Problema, población y objetivos",
+        "Alternativas de solución",
+        "Cadena de valor",
+        "Productos, actividades e indicadores",
+        "Presupuesto, cronograma, riesgos y sostenibilidad"
       ],
       "recursos": [
-        "Audiovisuales del Módulo 4",
-        "Guía complementaria del Módulo 4",
-        "Matriz de clasificación CTeI",
-        "Mapa de actores y aliados",
-        "Caso aplicado al contexto de Casanare"
+        "Ficha conceptual y ruta de aprendizaje",
+        "Cartilla de estudio desarrollada (lectura principal)",
+        "Infografía del módulo",
+        "Lecturas y fuentes oficiales",
+        "Taller territorial y rúbrica",
+        "Plantilla editable del producto",
+        "Evaluación en la plataforma",
+        "Síntesis y cierre",
+        "Glosario temático"
       ],
-      "actividad": "Retomar el perfil MGA, identificar su componente de conocimiento, clasificarlo preliminarmente y determinar los actores y capacidades necesarias.",
-      "formativa": "Clasificación de casos + lista de chequeo del componente CTeI y del mapa de actores.",
-      "conexion": "La iniciativa clasificada y sus aliados se preparan en el Módulo 5 para identificar una fuente de financiación y responder a una convocatoria.",
+      "actividad": "Convertir los conceptos del módulo en un producto práctico y argumentado: Perfil preliminar bajo enfoque MGA con evidencias y supuestos. El trabajo contribuye al perfil final de la iniciativa.",
+      "formativa": "Cuestionario del módulo en la plataforma, actividad de transferencia («En un párrafo, describe qué decisión de tu producto parcial no está respaldada todavía y qué evidencia necesitarías para mejorarla»), autoevaluación y rúbrica del taller.",
+      "conexion": "A continuación, inicia el módulo 5: Formulación de proyectos de Ciencia, Tecnología e Innovación (CTeI).",
       "documentos": [
         {
-          "material": "guia-m4",
-          "titulo": "Guía de estudio del Módulo 4 (PDF, borrador)"
+          "material": "ficha-m4",
+          "titulo": "Ficha conceptual y ruta de aprendizaje"
+        },
+        {
+          "material": "cartilla-m4",
+          "titulo": "Cartilla de estudio desarrollada"
+        },
+        {
+          "material": "lecturas-m4",
+          "titulo": "Lecturas y fuentes oficiales"
+        },
+        {
+          "material": "taller-m4",
+          "titulo": "Taller territorial y rúbrica"
+        },
+        {
+          "material": "plantilla-m4",
+          "titulo": "Plantilla editable del producto"
+        },
+        {
+          "material": "sintesis-m4",
+          "titulo": "Síntesis y cierre"
+        },
+        {
+          "material": "glosario-m4",
+          "titulo": "Glosario temático"
         }
-      ]
+      ],
+      "criterioProducto": "Producto esperado: Perfil preliminar bajo enfoque MGA con evidencias y supuestos. Se considera suficientemente desarrollado cuando cada decisión pueda explicarse, tenga relación con el problema, registre evidencia o declare hipótesis pendientes y pueda ser utilizada en el módulo siguiente."
     },
     {
       "id": "m5",
       "numero": 5,
-      "titulo": "Convocatorias, fuentes de financiación y preparación de proyectos",
+      "titulo": "Formulación de proyectos de Ciencia, Tecnología e Innovación (CTeI)",
       "color": "#D4025B",
       "colorSuave": "#FBE4EE",
       "duracion": "8 horas",
       "nivel": "Básico-aplicado",
-      "producto": "Lista de preparación del proyecto para convocatoria",
+      "producto": "Matriz de componente CTeI, metodología, resultados y evidencias",
       "publicado": true,
       "infografias": [
         {
-          "material": "ficha-m5",
-          "titulo": "Ficha del módulo 5"
-        },
-        {
-          "material": "tematica-m5",
-          "titulo": "Del proyecto a la oportunidad: la ruta para preparar tu proyecto"
+          "material": "infografia-m5",
+          "titulo": "Infografía del módulo 5"
         }
       ],
-      "proposito": "Fortalecer la capacidad para identificar fuentes de financiación, interpretar términos de referencia, verificar elegibilidad y pertinencia, organizar requisitos, soportes y aliados, y determinar el nivel de preparación de un proyecto para una convocatoria.",
-      "competencia": "Reconoce fuentes y mecanismos de financiación, interpreta condiciones de convocatoria y organiza requisitos, documentos y evidencias para preparar una postulación.",
+      "proposito": "Este módulo tiene como propósito orientar al participante en la identificación, clasificación y estructuración preliminar de proyectos de Ciencia, Tecnología e Innovación —CTeI—.",
+      "competencia": "Diferencia las tipologías de proyectos CTeI y clasifica una iniciativa preliminar según su componente de conocimiento, resultados esperados, evidencias, aliados técnicos y mecanismos de apropiación social.",
       "resultados": [
-        "Identifica mecanismos y fuentes de financiación compatibles con una iniciativa.",
-        "Interpreta los elementos básicos de unos Términos de Referencia.",
-        "Diferencia elegibilidad, pertinencia y preparación.",
-        "Reconoce requisitos habilitantes y criterios de evaluación.",
-        "Organiza aliados, documentos y evidencias de capacidad.",
-        "Aplica una lista de preparación antes de postular."
+        "Reconoce cuándo una iniciativa aborda un problema de conocimiento o innovación.",
+        "Diferencia categorías de CTeI y el alcance particular de guías de beneficios tributarios.",
+        "Define método, resultados, evidencias y estrategia de apropiación del conocimiento."
       ],
       "contenidos": [
-        "Fuentes y mecanismos de financiación",
-        "Cómo leer una convocatoria",
-        "Términos de Referencia – TdR",
-        "Elegibilidad y pertinencia",
-        "Requisitos habilitantes",
-        "Aliados y roles",
-        "Documentos y soportes",
-        "Criterios de evaluación",
-        "Presupuesto y contrapartidas",
-        "Evidencias de capacidad",
-        "Lista de preparación del proyecto"
+        "Concepto de proyecto CTeI",
+        "Proyecto convencional y proyecto CTeI",
+        "Tipologías CTeI",
+        "Apropiación social del conocimiento",
+        "Resultados, productos y evidencias CTeI",
+        "Aliados técnicos y académicos"
       ],
       "recursos": [
-        "Audiovisuales del Módulo 5",
-        "Guía complementaria del Módulo 5",
-        "Lista de preparación para convocatoria",
-        "Matriz de lectura de Términos de Referencia",
-        "Caso simulado de convocatoria"
+        "Ficha conceptual y ruta de aprendizaje",
+        "Cartilla de estudio desarrollada (lectura principal)",
+        "Infografía del módulo",
+        "Lecturas y fuentes oficiales",
+        "Taller territorial y rúbrica",
+        "Plantilla editable del producto",
+        "Evaluación en la plataforma",
+        "Síntesis y cierre",
+        "Glosario temático"
       ],
-      "actividad": "Aplicar una lista de preparación a la iniciativa formulada y determinar si está lista para postular, requiere maduración o debe buscar otra fuente.",
-      "formativa": "Autoevaluación + lista de chequeo de convocatoria.",
-      "conexion": "Una iniciativa financiada o lista para ejecución requiere seguimiento, evidencias, gestión de riesgos y sostenibilidad, aspectos desarrollados en el Módulo 6.",
+      "actividad": "Convertir los conceptos del módulo en un producto práctico y argumentado: Matriz de componente CTeI, metodología, resultados y evidencias. El trabajo contribuye al perfil final de la iniciativa.",
+      "formativa": "Cuestionario del módulo en la plataforma, actividad de transferencia («En un párrafo, describe qué decisión de tu producto parcial no está respaldada todavía y qué evidencia necesitarías para mejorarla»), autoevaluación y rúbrica del taller.",
+      "conexion": "A continuación, inicia el módulo 6: Convocatorias, seguimiento, evidencias y sostenibilidad.",
       "documentos": [
         {
-          "material": "guia-m5",
-          "titulo": "Guía de estudio del Módulo 5 (PDF, borrador)"
+          "material": "ficha-m5",
+          "titulo": "Ficha conceptual y ruta de aprendizaje"
+        },
+        {
+          "material": "cartilla-m5",
+          "titulo": "Cartilla de estudio desarrollada"
+        },
+        {
+          "material": "lecturas-m5",
+          "titulo": "Lecturas y fuentes oficiales"
+        },
+        {
+          "material": "taller-m5",
+          "titulo": "Taller territorial y rúbrica"
+        },
+        {
+          "material": "plantilla-m5",
+          "titulo": "Plantilla editable del producto"
+        },
+        {
+          "material": "sintesis-m5",
+          "titulo": "Síntesis y cierre"
+        },
+        {
+          "material": "glosario-m5",
+          "titulo": "Glosario temático"
         }
-      ]
+      ],
+      "criterioProducto": "Producto esperado: Matriz de componente CTeI, metodología, resultados y evidencias. Se considera suficientemente desarrollado cuando cada decisión pueda explicarse, tenga relación con el problema, registre evidencia o declare hipótesis pendientes y pueda ser utilizada en el módulo siguiente."
     },
     {
       "id": "m6",
       "numero": 6,
-      "titulo": "Seguimiento, evidencias, sostenibilidad y cierre del proyecto",
+      "titulo": "Convocatorias, seguimiento, evidencias y sostenibilidad",
       "color": "#6A259C",
       "colorSuave": "#EFE6F6",
       "duracion": "6 horas",
       "nivel": "Básico-aplicado",
-      "producto": "Plan básico de seguimiento y sostenibilidad + Ficha Básica Final de Proyecto",
+      "producto": "Expediente preliminar y lista de verificación de postulación",
       "publicado": true,
       "infografias": [
         {
-          "material": "ficha-m6",
-          "titulo": "Ficha del módulo 6"
-        },
-        {
-          "material": "tematica-m6",
-          "titulo": "Seguimiento, evidencias y sostenibilidad"
+          "material": "infografia-m6",
+          "titulo": "Infografía del módulo 6"
         }
       ],
-      "proposito": "Comprender la gestión del proyecto durante su ejecución y cierre, integrando seguimiento físico y financiero, indicadores, evidencias, riesgos, aprendizaje y sostenibilidad, y consolidar los productos de los módulos anteriores en una ficha final.",
-      "competencia": "Aplica criterios básicos de seguimiento, evidencias, gestión de riesgos y sostenibilidad para demostrar avances, tomar decisiones y consolidar el cierre del proyecto.",
+      "proposito": "Este módulo tiene como propósito fortalecer las capacidades del participante para revisar convocatorias, identificar requisitos habilitantes, reconocer criterios de evaluación, preparar soportes y comprender elementos básicos de seguimiento, evidencias y sostenibilidad.",
+      "competencia": "Reconoce los elementos básicos para presentar proyectos ante convocatorias y aplica criterios mínimos de seguimiento, gestión documental, evidencias, indicadores y sostenibilidad durante la formulación y ejecución.",
       "resultados": [
-        "Diferencia avance físico y avance financiero.",
-        "Relaciona indicadores, metas y fuentes de verificación.",
-        "Organiza evidencias de ejecución y trazabilidad.",
-        "Identifica alertas, riesgos y desviaciones.",
-        "Reconoce el seguimiento como fuente de aprendizaje y toma de decisiones.",
-        "Formula acciones de sostenibilidad.",
-        "Consolida la Ficha Básica Final de Proyecto de Innovación Pública o CTeI."
+        "Interpreta requisitos y criterios de convocatorias concretas sin asumir elegibilidad automática.",
+        "Construye lista de chequeo con soportes, responsables y fechas.",
+        "Propone matriz de seguimiento con indicadores, evidencias y sostenibilidad."
       ],
       "contenidos": [
-        "De la formulación a la ejecución",
-        "Seguimiento físico",
-        "Seguimiento financiero",
-        "Indicadores y alertas",
-        "Evidencias y trazabilidad",
-        "Riesgos y desviaciones",
-        "Aprendizaje y ajustes",
-        "Sostenibilidad",
-        "Cierre del proyecto",
-        "Lecciones aprendidas",
-        "Ejercicio final integrador"
+        "Lectura de convocatorias",
+        "Requisitos habilitantes y rechazo",
+        "Criterios de evaluación",
+        "Anexos y soportes",
+        "Seguimiento y evidencias",
+        "Sostenibilidad"
       ],
       "recursos": [
-        "Audiovisuales del Módulo 6",
-        "Guía complementaria del Módulo 6",
-        "Plan básico de seguimiento y sostenibilidad",
-        "Ficha Básica Final de Proyecto",
-        "Cuaderno transversal de herramientas"
+        "Ficha conceptual y ruta de aprendizaje",
+        "Cartilla de estudio desarrollada (lectura principal)",
+        "Infografía del módulo",
+        "Lecturas y fuentes oficiales",
+        "Taller territorial y rúbrica",
+        "Plantilla editable del producto",
+        "Evaluación en la plataforma",
+        "Síntesis y cierre",
+        "Glosario temático"
       ],
-      "actividad": "Construir un plan básico de seguimiento y consolidar los productos de los seis módulos en la ficha final del proyecto.",
-      "formativa": "Autoevaluación final + revisión integral de la ficha de proyecto.",
-      "conexion": "Cierre del curso y consolidación de una iniciativa preliminar que puede avanzar a procesos posteriores de estructuración técnica, validación o presentación a fuentes de financiación.",
+      "actividad": "Convertir los conceptos del módulo en un producto práctico y argumentado: Expediente preliminar y lista de verificación de postulación. El trabajo contribuye al perfil final de la iniciativa.",
+      "formativa": "Cuestionario del módulo en la plataforma, actividad de transferencia («En un párrafo, describe qué decisión de tu producto parcial no está respaldada todavía y qué evidencia necesitarías para mejorarla»), autoevaluación y rúbrica del taller.",
+      "conexion": "Conserva las seis evidencias y consolida la ficha final integradora del curso.",
       "documentos": [
         {
-          "material": "guia-m6",
-          "titulo": "Guía de estudio del Módulo 6 (PDF, borrador)"
+          "material": "ficha-m6",
+          "titulo": "Ficha conceptual y ruta de aprendizaje"
+        },
+        {
+          "material": "cartilla-m6",
+          "titulo": "Cartilla de estudio desarrollada"
+        },
+        {
+          "material": "lecturas-m6",
+          "titulo": "Lecturas y fuentes oficiales"
+        },
+        {
+          "material": "taller-m6",
+          "titulo": "Taller territorial y rúbrica"
+        },
+        {
+          "material": "plantilla-m6",
+          "titulo": "Plantilla editable del producto"
+        },
+        {
+          "material": "sintesis-m6",
+          "titulo": "Síntesis y cierre"
+        },
+        {
+          "material": "glosario-m6",
+          "titulo": "Glosario temático"
         }
-      ]
+      ],
+      "criterioProducto": "Producto esperado: Expediente preliminar y lista de verificación de postulación. Se considera suficientemente desarrollado cuando cada decisión pueda explicarse, tenga relación con el problema, registre evidencia o declare hipótesis pendientes y pueda ser utilizada en el módulo siguiente."
     }
   ]
 }

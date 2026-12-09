@@ -7,13 +7,13 @@ import { montarMarco } from '../ui/marco.js';
 import * as almacen from '../datos/almacen.js';
 import * as contenidos from '../datos/contenidos.js';
 import { recurso } from '../config.js';
-import { esc, fecha } from '../ui/componentes.js';
+import { esc, fecha, esImagen, tipoDocumento } from '../ui/componentes.js';
 import { notificar } from '../ui/avisos.js';
 
 const u = await montarMarco({ activo: '', exigir: 'admin' });
 
 const LETRAS = 'ABCDEF';
-const TIPOS = { infografia: 'Infografía (imagen)', documento: 'Documento descargable (PDF o imagen)' };
+const TIPOS = { infografia: 'Infografía (imagen)', documento: 'Documento descargable (PDF, Word o imagen)' };
 const ACEPTA = 'image/jpeg,image/png,image/webp,application/pdf';
 const MAX_MB = 20;
 
@@ -349,7 +349,7 @@ function usos(id) {
 
 function vistaPrevia(x) {
   if (!x.archivo) return '<span class="ed-mini vacio">Sin archivo</span>';
-  if (/\.pdf($|\?)/i.test(x.archivo)) return `<a class="ed-mini pdf" href="${esc(recurso(x.archivo))}" target="_blank" rel="noopener">PDF</a>`;
+  if (!esImagen(x.archivo)) return `<a class="ed-mini pdf" href="${esc(recurso(x.archivo))}" target="_blank" rel="noopener">${tipoDocumento(x.archivo)}</a>`;
   return `<img class="ed-mini" src="${esc(recurso(x.archivo))}" alt="">`;
 }
 

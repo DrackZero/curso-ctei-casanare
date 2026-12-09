@@ -39,5 +39,15 @@ export function abrirLupa(src, alt = '') {
   document.addEventListener('keydown', tecla);
 }
 
+/* Tipo de un archivo de materiales según su extensión: las imágenes se muestran,
+   los documentos (PDF o Word) se ofrecen como descarga. */
+export const esImagen = archivo => /\.(png|jpe?g|webp|gif|svg)($|\?)/i.test(String(archivo || ''));
+export const tipoDocumento = archivo => {
+  const a = String(archivo || '');
+  if (/\.pdf($|\?)/i.test(a)) return 'PDF';
+  if (/\.docx?($|\?)/i.test(a)) return 'Word';
+  return 'Archivo';
+};
+
 /* Parámetro de la URL, por ejemplo modulo.html?m=m2 */
 export const parametro = (nombre) => new URLSearchParams(location.search).get(nombre);

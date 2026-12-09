@@ -44,7 +44,7 @@ cuenta de coordinación es una cuenta inscrita a la que se le da el rol `admin` 
 |---|---|
 | raíz | Solo `index.html` (el ingreso) y `404.html`; el resto son archivos de configuración |
 | `paginas/` | Las pantallas internas: inicio, módulo, evaluación, resultado, notas, seguimiento, informe y revisión |
-| `assets/` | Imágenes de marca, fichas de los módulos y PDF del curso |
+| `assets/` | Imágenes de marca, infografías (`img/infografias/`) y documentos de estudio del curso (`docs/biblioteca/`) |
 | `css/` | `base` (colores y tipografía) · `layout` (encabezado, pie) · `componentes` · `vistas` · `graficas` · `reporte` |
 | `js/datos/` | De dónde salen y a dónde van los datos |
 | `js/nucleo/` | Reglas: sesión, avance, calificación y estadísticas |
@@ -96,17 +96,25 @@ Allí aparecen las piezas gráficas del curso con el módulo al que están asign
 tiene un campo de decisión y observación; el botón **Exportar observaciones** descarga un
 archivo JSON con lo registrado.
 
-Cada módulo tiene una **ficha de presentación** y una o dos **fichas temáticas**
-(`assets/img/fichas/`, en WebP), con la numeración del documento «MÓDULOS DE FORMACIÓN».
+El contenido sigue la **Biblioteca CTeI reconstruida** (noviembre de 2026): cada módulo tiene
+su infografía (`assets/img/infografias/`) y sus documentos de estudio en Word
+(`assets/docs/biblioteca/modulo-N/`): ficha conceptual, cartilla, lecturas, taller y rúbrica,
+plantilla, síntesis y glosario. La infografía general y cuatro documentos transversales
+(`assets/docs/biblioteca/general/`) aparecen en el inicio. Los solucionarios y los documentos
+internos del equipo docente **no** van en este repositorio.
 
 ---
 
 ## Pendientes
 
-- Validar el banco de preguntas (10 por módulo, 8 al azar por intento) con los responsables técnicos de cada módulo
-  (`contenido/preguntas/*.json`, campo `estado`; las respuestas correctas están en la tabla `claves` de Supabase).
-- Cargar los PDF y audiovisuales de cada módulo en `assets/docs/`.
+- **Módulo 1:** la biblioteca trajo accesos directos a OneDrive en lugar de la ficha, la cartilla,
+  las lecturas, el taller, la plantilla y la evaluación. Están registrados como «faltantes» en la
+  revisión de materiales. Mientras llegan, el módulo 1 conserva su banco de 10 preguntas anterior.
+- **Respuestas de las evaluaciones de los módulos 2 a 6** (6 preguntas cada una): están en los
+  solucionarios internos, que no vinieron. Se cargan desde el Editor de contenidos; hasta entonces
+  el servidor rechaza las evaluaciones de esos módulos.
+- Confirmar la nota mínima (hoy 70): la biblioteca indica que la define la entidad.
 - Conseguir el logotipo CTeI y el escudo en vector.
 - Enlazar las redes institucionales en `js/config.js` (`ENLACES_INSTITUCIONALES`).
 - Configurar un SMTP institucional en Supabase antes de abrir inscripciones masivas.
-- Definir quién firma la constancia y validar las guías de estudio (borradores en `assets/docs/`).
+- Definir quién firma la constancia.

@@ -5,7 +5,7 @@ import { montarMarco } from '../ui/marco.js';
 import * as contenidos from '../datos/contenidos.js';
 import * as revisiones from '../datos/revisiones.js';
 import { recurso } from '../config.js';
-import { esc } from '../ui/componentes.js';
+import { esc, esImagen, tipoDocumento } from '../ui/componentes.js';
 import { notificar } from '../ui/avisos.js';
 import { abrirLupa } from '../ui/componentes.js';
 
@@ -71,13 +71,14 @@ async function pintar() {
       const r = revs[m.id] || {};
       return `<article class="rev-item" style="--mod:${mod ? mod.color : 'var(--gob)'}">
         <div class="rev-img">
-          ${m.archivo
-            ? `<img src="${recurso(m.archivo)}" alt="${esc(m.titulo)}" data-lupa="${recurso(m.archivo)}">`
-            : '<div class="rev-vacio">Sin archivo</div>'}
+          ${!m.archivo ? '<div class="rev-vacio">Sin archivo</div>'
+            : esImagen(m.archivo)
+              ? `<img src="${recurso(m.archivo)}" alt="${esc(m.titulo)}" data-lupa="${recurso(m.archivo)}">`
+              : `<a class="rev-vacio rev-doc" href="${esc(recurso(m.archivo))}" target="_blank" rel="noopener">Abrir documento (${tipoDocumento(m.archivo)})</a>`}
         </div>
         <div class="rev-datos">
           <div class="rev-top">
-            <span class="rotulo" style="color:var(--mod)">${mod ? 'Módulo ' + mod.numero : 'Sin módulo'}</span>
+            <span class="rotulo" style="color:var(--mod)">${mod ? 'Módulo ' + mod.numero : m.moduloAsignado === 'curso' ? 'Material del curso' : 'Sin módulo'}</span>
             <span class="pastilla ${et.pastilla}">${et.texto}</span>
           </div>
           <h3>${esc(m.titulo)}</h3>

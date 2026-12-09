@@ -6,7 +6,7 @@ import * as almacen from '../datos/almacen.js';
 import * as progreso from '../nucleo/progreso.js';
 import * as evaluacion from '../nucleo/evaluacion.js';
 import { PAGINAS, recurso } from '../config.js';
-import { esc, fecha, parametro, abrirLupa } from '../ui/componentes.js';
+import { esc, fecha, parametro, abrirLupa, tipoDocumento } from '../ui/componentes.js';
 
 const id = parametro('m') || 'm1';
 let seccionAbierta = null;
@@ -143,11 +143,13 @@ function cuerpoSeccion(m, k) {
     const docs = (m.documentos || []).map(d => ({ ...d, mat: catalogoActual.find(x => x.id === d.material) })).filter(d => d.mat && d.mat.archivo);
     return `<ul>${m.recursos.map(r => `<li>${esc(r)}</li>`).join('')}</ul>` + (docs.length
       ? `<h4 style="margin-top:.8rem">Descargables</h4><ul>${docs.map(d =>
-          `<li><a href="${esc(recurso(d.mat.archivo))}" target="_blank" rel="noopener">${esc(d.titulo || d.mat.titulo)}</a></li>`).join('')}</ul>`
+          `<li><a href="${esc(recurso(d.mat.archivo))}" target="_blank" rel="noopener">${esc(d.titulo || d.mat.titulo)}</a> <span class="pista">(${tipoDocumento(d.mat.archivo)})</span></li>`).join('')}</ul>`
       : '<p class="nota-pie">Los archivos descargables se habilitan al cargar los materiales definitivos del curso.</p>');
   }
   if (k === 'actividad')   return `<p>${esc(m.actividad)}</p><p style="margin-top:.6rem"><strong>Evaluación formativa:</strong> ${esc(m.formativa)}</p>`;
-  if (k === 'producto')    return `<p><strong>${esc(m.producto)}</strong></p><p style="margin-top:.6rem"><strong>Conexión con el siguiente módulo:</strong> ${esc(m.conexion)}</p>`;
+  if (k === 'producto')    return `<p><strong>${esc(m.producto)}</strong></p>`
+    + (m.criterioProducto ? `<p style="margin-top:.6rem">${esc(m.criterioProducto)}</p>` : '')
+    + `<p style="margin-top:.6rem"><strong>Conexión con el siguiente módulo:</strong> ${esc(m.conexion)}</p>`;
   return '';
 }
 

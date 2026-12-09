@@ -1,161 +1,89 @@
 {
   "moduloId": "m3",
   "numero": 3,
-  "titulo": "Formulación de proyectos bajo Metodología General Ajustada – MGA",
+  "titulo": "Problemas públicos, retos territoriales y diagnóstico basado en evidencia",
   "notaMinima": 70,
-  "preguntasPorIntento": 8,
-  "nota": "Banco v2 redactado por el equipo de desarrollo a partir de los resultados de aprendizaje. Requiere validación del responsable técnico del módulo.",
+  "preguntasPorIntento": 6,
+  "nota": "Cuestionario de la Biblioteca CTeI reconstruida (noviembre de 2026). Las respuestas correctas y la retroalimentación están en los solucionarios internos del equipo docente, que no vinieron en el paquete: deben cargarse desde el editor de contenidos.",
+  "actualizado": "2026-12-09",
   "preguntas": [
     {
-      "id": "m3-p01",
-      "enunciado": "En la lógica de la MGA, el objetivo general de un proyecto corresponde a:",
-      "opciones": [
-        "La suma de todas las actividades que se van a contratar durante la ejecución del proyecto",
-        "El valor total del presupuesto distribuido por fuentes de financiación",
-        "La misión institucional de la entidad que ejecutará el proyecto",
-        "El problema central expresado como la situación positiva que se quiere alcanzar"
-      ],
-      "resultadoAprendizaje": 1,
-      "resultadoTexto": "Relaciona problema, objetivo y alternativa de solución.",
+      "id": "m3-e01",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "enunciado": "¿Cuál formulación expresa un problema?",
+      "opciones": [
+        "No existe una aplicación móvil",
+        "Uso insuficiente de información agroclimática en decisiones rurales",
+        "Comprar estaciones meteorológicas",
+        "Construir un portal web"
+      ],
+      "observacion": "",
+      "validadoPor": ""
     },
     {
-      "id": "m3-p02",
-      "enunciado": "La Metodología General Ajustada (MGA) es:",
-      "opciones": [
-        "Un fondo nacional que financia proyectos de municipios de categoría sexta",
-        "La herramienta del DNP para formular y presentar proyectos de inversión pública",
-        "Una norma que regula la contratación de proyectos de ciencia y tecnología en el país",
-        "Un programa de contabilidad que usan las entidades territoriales para sus presupuestos"
-      ],
-      "resultadoAprendizaje": 1,
-      "resultadoTexto": "Relaciona problema, objetivo y alternativa de solución.",
+      "id": "m3-e02",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "enunciado": "¿Qué información debe tener una línea base?",
+      "opciones": [
+        "Únicamente una meta futura",
+        "Solo un número",
+        "Valor, población, período, método y fuente",
+        "Solo una opinión"
+      ],
+      "observacion": "",
+      "validadoPor": ""
     },
     {
-      "id": "m3-p03",
-      "enunciado": "En la cadena de valor, un producto es:",
-      "opciones": [
-        "El bien o servicio que entrega el proyecto como resultado de sus actividades",
-        "Un insumo que se adquiere para poder ejecutar las actividades del proyecto",
-        "El cambio de largo plazo que se espera en las condiciones de vida de la población",
-        "Una tarea del cronograma que el equipo debe realizar en un plazo definido"
-      ],
-      "resultadoAprendizaje": 2,
-      "resultadoTexto": "Construye una cadena de valor coherente.",
+      "id": "m3-e03",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "enunciado": "¿Qué es una causa directa?",
+      "opciones": [
+        "Una meta deseada",
+        "Un requisito de financiación",
+        "Una actividad del proyecto",
+        "Factor que explica cercanamente el problema"
+      ],
+      "observacion": "",
+      "validadoPor": ""
     },
     {
-      "id": "m3-p04",
-      "enunciado": "¿Cuál es el orden correcto de la cadena de valor?",
-      "opciones": [
-        "Productos → insumos → actividades → impactos → resultados",
-        "Impactos → resultados → actividades → insumos → productos",
-        "Insumos → actividades → productos → resultados → impactos",
-        "Actividades → impactos → insumos → productos → resultados"
-      ],
-      "resultadoAprendizaje": 2,
-      "resultadoTexto": "Construye una cadena de valor coherente.",
+      "id": "m3-e04",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "enunciado": "¿El árbol de objetivos se crea cambiando palabras sin análisis?",
+      "opciones": [
+        "No, debe comprobarse consistencia causal",
+        "Sí si hay suficientes actores",
+        "Sí en herramientas digitales",
+        "Sí"
+      ],
+      "observacion": "",
+      "validadoPor": ""
     },
     {
-      "id": "m3-p05",
-      "enunciado": "¿Cuál de las siguientes es una actividad y no un producto?",
-      "opciones": [
-        "Servicio de asistencia técnica a productores agropecuarios prestado",
-        "Sede educativa construida y dotada",
-        "Documento de lineamientos técnicos elaborado",
-        "Realizar talleres de capacitación con los productores"
-      ],
-      "resultadoAprendizaje": 3,
-      "resultadoTexto": "Diferencia productos de actividades.",
+      "id": "m3-e05",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "enunciado": "¿Qué hacer ante datos insuficientes?",
+      "opciones": [
+        "Inventar un promedio",
+        "Registrar brecha y planear recolección",
+        "Eliminar el indicador",
+        "Usar datos nacionales como municipales sin explicación"
+      ],
+      "observacion": "",
+      "validadoPor": ""
     },
     {
-      "id": "m3-p06",
-      "enunciado": "Un indicador básico debe permitir:",
-      "opciones": [
-        "Medir de forma clara y verificable el avance hacia un producto o resultado",
-        "Describir la historia, la misión y la visión de la entidad que ejecuta el proyecto",
-        "Reemplazar el presupuesto cuando todavía no se tiene información de costos",
-        "Justificar el nombre del proyecto ante el comité que lo evalúa"
-      ],
-      "resultadoAprendizaje": 4,
-      "resultadoTexto": "Formula indicadores y metas básicas.",
+      "id": "m3-e06",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
-    },
-    {
-      "id": "m3-p07",
-      "enunciado": "¿Cuál de las siguientes es una meta bien formulada?",
+      "enunciado": "¿Una entrevista a pocos productores permite inferir al departamento?",
       "opciones": [
-        "«Mejorar de manera significativa la productividad agropecuaria de la región»",
-        "«Hacer todo lo posible por capacitar a los productores»",
-        "«150 productores con asistencia técnica en 12 meses»",
-        "«Realizar actividades de fortalecimiento institucional»"
+        "Sí si coincide con la hipótesis",
+        "Siempre",
+        "Solo con un diseño justificable y límites expresos",
+        "Sí si la realiza una entidad"
       ],
-      "resultadoAprendizaje": 4,
-      "resultadoTexto": "Formula indicadores y metas básicas.",
-      "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
-    },
-    {
-      "id": "m3-p08",
-      "enunciado": "El presupuesto preliminar de un proyecto debe:",
-      "opciones": [
-        "Fijarse primero y luego definir actividades que permitan justificar todo el monto",
-        "Costear cada actividad necesaria para obtener los productos, con valores sustentados",
-        "Incluir únicamente los gastos de personal, porque los demás se definen en la ejecución",
-        "Copiarse de un proyecto anterior de la entidad para ahorrar tiempo en la formulación"
-      ],
-      "resultadoAprendizaje": 5,
-      "resultadoTexto": "Organiza un presupuesto y cronograma preliminar.",
-      "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
-    },
-    {
-      "id": "m3-p09",
-      "enunciado": "En la formulación de un proyecto, un riesgo es:",
-      "opciones": [
-        "Un problema que ya ocurrió durante la formulación y que no tiene solución posible",
-        "Un evento que podría ocurrir y afectar los objetivos, para el cual se prevén acciones",
-        "Una actividad adicional que se agrega al cronograma por recomendación del supervisor",
-        "Un costo imprevisto que se suma siempre al presupuesto con un porcentaje fijo"
-      ],
-      "resultadoAprendizaje": 6,
-      "resultadoTexto": "Identifica riesgos y acciones de sostenibilidad.",
-      "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
-    },
-    {
-      "id": "m3-p10",
-      "enunciado": "Revisar la coherencia interna del perfil del proyecto significa verificar que:",
-      "opciones": [
-        "El documento tenga el número de páginas y los anexos que exige la plantilla oficial",
-        "Todas las secciones del perfil usen el mismo formato, tipo de letra y estilo de redacción",
-        "El presupuesto alcance el valor máximo permitido por la fuente de financiación",
-        "Problema, objetivos, productos, actividades, indicadores y presupuesto estén conectados"
-      ],
-      "resultadoAprendizaje": 7,
-      "resultadoTexto": "Verifica la coherencia interna del perfil del proyecto.",
-      "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "observacion": "",
+      "validadoPor": ""
     }
-  ],
-  "actualizado": "2026-10-20"
+  ]
 }
