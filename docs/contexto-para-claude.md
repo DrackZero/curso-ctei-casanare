@@ -27,7 +27,7 @@ Estado al 7 de noviembre de 2026.
 | 20 oct. | Fichas nuevas (6 de presentación + 8 temáticas, WebP) y banco v2: 10 preguntas por módulo, 8 al azar por intento |
 | 21 oct. | Visor de fichas con una sola barra de desplazamiento; `es_admin()` movida al esquema `privado`; `guardar_preguntas()` como SECURITY INVOKER |
 | 27 oct. | Constancia de finalización con código y QR, página pública de verificación, y 6 guías de estudio en PDF (borradores) |
-| 9 dic. | Rama `biblioteca-ctei-2026`: contenido de la Biblioteca CTeI reconstruida (nuevo orden de los módulos 2 a 6, infografías y documentos Word, evaluaciones de 6 preguntas, materiales generales en el inicio). Sin publicar en `main`: falta el módulo 1 y las respuestas de las evaluaciones |
+| 9 dic. | Rama `biblioteca-ctei-2026`: contenido de la Biblioteca CTeI reconstruida (nuevo orden de los módulos 2 a 6, infografías y documentos Word, evaluaciones de 6 preguntas, materiales generales en el inicio). Publicada en `main` el mismo día aunque incompleta: falta el módulo 1 y las respuestas de las evaluaciones. La versión anterior quedó guardada fuera del repositorio en `Documents/curso-ctei-casanare-version-anterior` |
 
 ## 3. Decisiones tomadas y por qué
 
