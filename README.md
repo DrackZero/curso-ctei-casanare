@@ -107,10 +107,11 @@ internos del equipo docente **no** van en este repositorio.
 
 ## Pendientes
 
-- **Respuestas de las evaluaciones** (6 preguntas por módulo): están en los solucionarios internos,
-  que no vinieron. Se cargan desde el Editor de contenidos; hasta entonces el servidor rechaza las
-  evaluaciones. Los documentos del módulo 1 llegaron después, en PDF (la plantilla también, aunque
-  debería ser editable).
+- **Validar las respuestas de las evaluaciones** (6 preguntas por módulo): las propuso el equipo de
+  desarrollo el 10 de diciembre de 2026, porque los solucionarios internos no llegaron. Están en la
+  tabla `claves` y se corrigen desde el Editor de contenidos.
+- Plantilla editable del módulo 1 en Word (llegó en PDF). Corregir el enlace roto del DANE en la
+  cartilla del módulo 3 y el título cortado en las infografías de los módulos 3 y 5.
 - Confirmar la nota mínima (hoy 70): la biblioteca indica que la define la entidad.
 - Conseguir el logotipo CTeI y el escudo en vector.
 - Enlazar las redes institucionales en `js/config.js` (`ENLACES_INSTITUCIONALES`).

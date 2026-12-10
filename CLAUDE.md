@@ -19,6 +19,9 @@ Contexto completo, historial de decisiones y pendientes: [`docs/contexto-para-cl
 - `js/config.js`: URL y clave *publishable* de Supabase (pública por diseño), y `PAGINAS`.
 - `supabase/esquema.sql`: tablas, políticas RLS, funciones y bucket. **Idempotente**: se vuelve
   a ejecutar completo en el SQL Editor de Supabase después de cada cambio. Nunca se aplica solo.
+- Contenido del curso: «Biblioteca CTeI reconstruida» (noviembre de 2026). Infografías en
+  `assets/img/infografias/`, documentos en `assets/docs/biblioteca/`. Si existe una fila
+  `preguntas:mX` en la tabla `contenido`, tapa al JSON del repositorio.
 - Librerías copiadas en `js/vendor/` (supabase-js 2.117.2, qrcode-generator 1.4.4). CSP en cada
   HTML: solo scripts propios y de cdnjs; no usar scripts en línea.
 
@@ -35,10 +38,11 @@ Contexto completo, historial de decisiones y pendientes: [`docs/contexto-para-cl
 
 ## Flujo de trabajo
 
-- Probar sin Supabase real: el entorno de nube no llega a `*.supabase.co`. Se usa PostgreSQL
-  local con un esquema `auth`/`storage` simulado para probar `esquema.sql` y las políticas, y
-  Playwright (Chromium en `/opt/pw-browsers/chromium`) con las peticiones a Supabase
-  interceptadas para probar las pantallas.
+- Probar las pantallas sin tocar la base real: `pruebas/servidor_prueba.py` sirve una copia del
+  sitio y simula Supabase (pasos en `docs/contexto-para-claude.md`, sección 7). La calificación se
+  prueba con el modo prueba de la coordinación en el sitio real.
+- Datos en Supabase: con el conector de Supabase se consulta y se cambia la base; antes de borrar
+  o cambiar algo grande, explicarle al usuario qué hace y esperar su visto bueno.
 - Comprobar sintaxis: `node --input-type=module --check < archivo.js`.
 - Servir local: `python3 -m http.server 8000`.
 - Publicar: commit en la rama de trabajo y push también a `main` (GitHub Pages publica `main`).
