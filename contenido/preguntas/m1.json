@@ -3,159 +3,87 @@
   "numero": 1,
   "titulo": "Gestión del conocimiento, innovación pública y valor público",
   "notaMinima": 70,
-  "preguntasPorIntento": 8,
-  "nota": "Banco v2 redactado por el equipo de desarrollo a partir de los resultados de aprendizaje. Requiere validación del responsable técnico del módulo.",
+  "preguntasPorIntento": 6,
+  "nota": "Cuestionario de la Biblioteca CTeI reconstruida (noviembre de 2026), recibido en PDF el 9 de diciembre de 2026. Las respuestas correctas y la retroalimentación están en los solucionarios internos del equipo docente: deben cargarse desde el editor de contenidos.",
+  "actualizado": "2026-12-09",
   "preguntas": [
     {
-      "id": "m1-p01",
-      "enunciado": "¿En qué consiste la gestión del conocimiento en una entidad pública?",
-      "opciones": [
-        "Guardar todos los documentos de la entidad en un archivo central organizado por fechas y dependencias",
-        "Contratar capacitaciones externas para que los funcionarios actualicen sus conocimientos",
-        "Identificar, compartir y usar el conocimiento disponible para decidir y mejorar la gestión",
-        "Implementar un software de gestión documental que reemplace los archivos en papel"
-      ],
-      "resultadoAprendizaje": 1,
-      "resultadoTexto": "Explica qué es la gestión del conocimiento y su importancia para la gestión pública territorial.",
+      "id": "m1-e01",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "enunciado": "¿Qué convierte un registro de lluvia en conocimiento aplicable?",
+      "opciones": [
+        "Convertirlo automáticamente en una aplicación",
+        "Compartirlo sin verificación",
+        "Publicarlo sin contexto",
+        "Interpretarlo con fuente, lugar y necesidades de decisión"
+      ],
+      "observacion": "",
+      "validadoPor": ""
     },
     {
-      "id": "m1-p02",
-      "enunciado": "La gestión del conocimiento es importante para la gestión pública territorial porque:",
-      "opciones": [
-        "Evita que se pierdan aprendizajes cuando cambian los equipos o las administraciones",
-        "Permite que cada administración empiece sus proyectos desde cero, sin depender de las anteriores",
-        "Asegura que los proyectos formulados por la entidad sean aprobados en las convocatorias",
-        "Reemplaza la planeación, porque las decisiones se toman con base en la experiencia acumulada"
-      ],
-      "resultadoAprendizaje": 1,
-      "resultadoTexto": "Explica qué es la gestión del conocimiento y su importancia para la gestión pública territorial.",
+      "id": "m1-e02",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "enunciado": "¿Cuál es un ejemplo de conocimiento tácito?",
+      "opciones": [
+        "Serie oficial de datos",
+        "Experiencia de un productor sobre prácticas locales",
+        "Manual de operación",
+        "Procedimiento institucional firmado"
+      ],
+      "observacion": "",
+      "validadoPor": ""
     },
     {
-      "id": "m1-p03",
-      "enunciado": "¿Qué diferencia el conocimiento tácito del explícito?",
-      "opciones": [
-        "El tácito está documentado en manuales; el explícito se transmite de forma oral",
-        "El explícito solo existe en medios digitales; el tácito, en documentos impresos",
-        "Son el mismo conocimiento, pero el tácito se usa en el sector privado",
-        "El tácito está en la experiencia de las personas; el explícito está documentado"
-      ],
-      "resultadoAprendizaje": 2,
-      "resultadoTexto": "Diferencia conocimiento tácito y explícito.",
+      "id": "m1-e03",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "enunciado": "¿Qué es un resultado de valor público?",
+      "opciones": [
+        "Celebrar diez reuniones",
+        "Comprar una plataforma",
+        "Aumentar decisiones fundamentadas en información accesible",
+        "Imprimir cien afiches"
+      ],
+      "observacion": "",
+      "validadoPor": ""
     },
     {
-      "id": "m1-p04",
-      "enunciado": "¿Cuál de los siguientes es un ejemplo de conocimiento tácito?",
-      "opciones": [
-        "El manual de procedimientos publicado en la página web de la entidad",
-        "Lo que sabe un funcionario sobre cómo destrabar los trámites que suelen demorarse",
-        "El informe de gestión anual que la Gobernación presenta a la Asamblea",
-        "La base de datos con los beneficiarios de los programas sociales del departamento"
-      ],
-      "resultadoAprendizaje": 2,
-      "resultadoTexto": "Diferencia conocimiento tácito y explícito.",
+      "id": "m1-e04",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "enunciado": "¿Innovación pública exige un desarrollo digital?",
+      "opciones": [
+        "Únicamente con inteligencia artificial",
+        "Sí, siempre",
+        "No: puede cambiar procesos y relaciones",
+        "Solo si hay compra pública"
+      ],
+      "observacion": "",
+      "validadoPor": ""
     },
     {
-      "id": "m1-p05",
-      "enunciado": "¿Cuál es una buena forma de convertir conocimiento tácito en explícito?",
-      "opciones": [
-        "Pedir a los funcionarios con experiencia que resuelvan personalmente cada caso nuevo",
-        "Documentar lecciones aprendidas en guías o fichas que otros puedan consultar",
-        "Limitar el intercambio de información entre dependencias para proteger los datos",
-        "Contratar personal nuevo que reemplace a quienes tienen más experiencia"
-      ],
-      "resultadoAprendizaje": 2,
-      "resultadoTexto": "Diferencia conocimiento tácito y explícito.",
+      "id": "m1-e05",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "enunciado": "¿Qué harías ante diferencias entre datos y testimonios?",
+      "opciones": [
+        "Triangular fuentes y registrar limitaciones",
+        "Elegir la versión más conveniente",
+        "Descartar testimonios",
+        "Descartar datos"
+      ],
+      "observacion": "",
+      "validadoPor": ""
     },
     {
-      "id": "m1-p06",
-      "enunciado": "La innovación pública se entiende como:",
-      "opciones": [
-        "La incorporación de tecnología digital en todos los trámites y servicios de la entidad",
-        "Un procedimiento administrativo para aprobar proyectos nuevos en la entidad",
-        "Una estrategia de comunicaciones para mejorar la imagen institucional ante la ciudadanía",
-        "Un proceso de mejora, adaptación o creación de soluciones que generan valor público"
-      ],
-      "resultadoAprendizaje": 3,
-      "resultadoTexto": "Reconoce la innovación pública como proceso de mejora, adaptación o creación de soluciones.",
+      "id": "m1-e06",
       "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
-    },
-    {
-      "id": "m1-p07",
-      "enunciado": "¿Cuál de estas situaciones es un ejemplo de innovación pública por adaptación?",
+      "enunciado": "¿Qué evidencia ayuda a validar un piloto?",
       "opciones": [
-        "Ajustar a un municipio de Casanare una solución que ya funcionó en otro territorio",
-        "Mantener el mismo procedimiento sin cambios porque ha funcionado durante años",
-        "Comprar equipos de cómputo nuevos para todas las dependencias de la alcaldía",
-        "Copiar textualmente el plan de desarrollo de otro departamento sin revisarlo"
+        "Variación observada frente a una línea base",
+        "Cantidad de fotos promocionales",
+        "Nombre de la aplicación",
+        "Número de computadores comprados"
       ],
-      "resultadoAprendizaje": 3,
-      "resultadoTexto": "Reconoce la innovación pública como proceso de mejora, adaptación o creación de soluciones.",
-      "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
-    },
-    {
-      "id": "m1-p08",
-      "enunciado": "El valor público se refiere a:",
-      "opciones": [
-        "El porcentaje del presupuesto que la entidad logra ejecutar durante la vigencia",
-        "El número de contratos y convenios firmados por la administración en el año",
-        "El beneficio real que reciben las personas como resultado de la gestión pública",
-        "El precio que tendría un servicio público si se vendiera en el mercado"
-      ],
-      "resultadoAprendizaje": 4,
-      "resultadoTexto": "Relaciona conocimiento, innovación y valor público.",
-      "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
-    },
-    {
-      "id": "m1-p09",
-      "enunciado": "¿Cómo se relacionan el conocimiento, la innovación y el valor público?",
-      "opciones": [
-        "Son conceptos independientes que se trabajan en momentos distintos de la gestión",
-        "El valor público se mide por la cantidad de dinero invertida en proyectos de innovación",
-        "La innovación permite prescindir del conocimiento previo de la entidad y del territorio",
-        "El conocimiento alimenta soluciones innovadoras que generan valor público para las personas"
-      ],
-      "resultadoAprendizaje": 4,
-      "resultadoTexto": "Relaciona conocimiento, innovación y valor público.",
-      "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
-    },
-    {
-      "id": "m1-p10",
-      "enunciado": "Una oportunidad de innovación territorial surge cuando:",
-      "opciones": [
-        "Hay una situación que se puede mejorar y existen conocimiento y actores para abordarla",
-        "Quedan recursos sin ejecutar al final de la vigencia y es necesario invertirlos",
-        "Se expide una nueva norma nacional que obliga a la entidad a modernizarse",
-        "Un consultor externo recomienda implementar una herramienta tecnológica"
-      ],
-      "resultadoAprendizaje": 5,
-      "resultadoTexto": "Identifica una oportunidad de innovación aplicable a una situación real.",
-      "estado": "por-validar",
-      "validadoPor": "",
-      "observacion": ""
+      "observacion": "",
+      "validadoPor": ""
     }
-  ],
-  "actualizado": "2026-10-20"
+  ]
 }

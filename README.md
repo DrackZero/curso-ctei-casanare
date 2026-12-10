@@ -107,12 +107,10 @@ internos del equipo docente **no** van en este repositorio.
 
 ## Pendientes
 
-- **Módulo 1:** la biblioteca trajo accesos directos a OneDrive en lugar de la ficha, la cartilla,
-  las lecturas, el taller, la plantilla y la evaluación. Están registrados como «faltantes» en la
-  revisión de materiales. Mientras llegan, el módulo 1 conserva su banco de 10 preguntas anterior.
-- **Respuestas de las evaluaciones de los módulos 2 a 6** (6 preguntas cada una): están en los
-  solucionarios internos, que no vinieron. Se cargan desde el Editor de contenidos; hasta entonces
-  el servidor rechaza las evaluaciones de esos módulos.
+- **Respuestas de las evaluaciones** (6 preguntas por módulo): están en los solucionarios internos,
+  que no vinieron. Se cargan desde el Editor de contenidos; hasta entonces el servidor rechaza las
+  evaluaciones. Los documentos del módulo 1 llegaron después, en PDF (la plantilla también, aunque
+  debería ser editable).
 - Confirmar la nota mínima (hoy 70): la biblioteca indica que la define la entidad.
 - Conseguir el logotipo CTeI y el escudo en vector.
 - Enlazar las redes institucionales en `js/config.js` (`ENLACES_INSTITUCIONALES`).

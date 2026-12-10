@@ -18,8 +18,8 @@
           "titulo": "Infografía del módulo 1"
         }
       ],
-      "proposito": "Fortalecer la capacidad del participante para reconocer y utilizar el conocimiento disponible en entidades, comunidades y territorios, comprender la innovación pública como una herramienta de mejora y formular una oportunidad inicial orientada a generar valor público.",
-      "competencia": "Reconoce la gestión del conocimiento y la innovación pública como herramientas para identificar oportunidades de mejora, fortalecer la toma de decisiones y generar valor público en el territorio.",
+      "proposito": "Introducir al participante en los fundamentos de la gestión del conocimiento, la innovación pública y la generación de valor público, como elementos esenciales para transformar problemas, necesidades u oportunidades territoriales en iniciativas pertinentes.",
+      "competencia": "Reconoce la gestión del conocimiento y la innovación pública como herramientas para identificar oportunidades de mejora, fortalecer la toma de decisiones, generar valor público y proponer soluciones frente a problemas institucionales, comunitarios o territoriales.",
       "resultados": [
         "Diferencia datos, información y conocimiento, y reconoce conocimiento tácito y explícito.",
         "Identifica oportunidades de mejora pública que no dependan exclusivamente de tecnología.",
@@ -43,8 +43,8 @@
         "Síntesis y cierre",
         "Glosario temático"
       ],
-      "actividad": "Desarrollar el taller territorial del módulo y construir el producto: Ficha de oportunidad de innovación pública.",
-      "formativa": "Cuestionario del módulo en la plataforma, actividad de transferencia, autoevaluación y rúbrica del taller.",
+      "actividad": "Convertir los conceptos del módulo en un producto práctico y argumentado: Ficha de oportunidad de innovación pública. El trabajo contribuye al perfil final de la iniciativa.",
+      "formativa": "Cuestionario del módulo en la plataforma, actividad de transferencia («En un párrafo, describe qué decisión de tu producto parcial no está respaldada todavía y qué evidencia necesitarías para mejorarla»), autoevaluación y rúbrica del taller.",
       "conexion": "A continuación, inicia el módulo 2: Sistema CTeI, actores y fuentes de financiación.",
       "documentos": [
         {
@@ -75,7 +75,8 @@
           "material": "glosario-m1",
           "titulo": "Glosario temático"
         }
-      ]
+      ],
+      "criterioProducto": "Producto esperado: Ficha de oportunidad de innovación pública. Se considera suficientemente desarrollado cuando cada decisión pueda explicarse, tenga relación con el problema, registre evidencia o declare hipótesis pendientes y pueda ser utilizada en el módulo siguiente."
     },
     {
       "id": "m2",
